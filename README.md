@@ -15,10 +15,11 @@ Most of what I build has nothing to do with go-to-market. I make things that don
 | [anti-slop](https://github.com/daharmattan1/anti-slop) | A field guide plus drop-in rules files and installable skills that keep AI-assisted writing from reading like a machine wrote it, the public half of my harness's content gates. MIT code, CC BY 4.0 content. |
 | [framework-field-guide](https://github.com/daharmattan1/framework-field-guide) | An agent-callable catalog of about 43 corporate operating frameworks (RACI, OKRs, Wardley Mapping, JTBD and more), plus a Claude Code skill that routes a decision to the right one and flags when two conflict. Every claim is labeled with where its evidence comes from (MIT / CC BY). |
 | [sacred-guide](https://github.com/daharmattan1/sacred-guide) | The transcripts, agent memory, and decisions behind the six-agent guide to living, which is free to read at [sacredguide.org](https://sacredguide.org). |
-| [handbook-for-living](https://github.com/daharmattan1/handbook-for-living) | The first run of that experiment, six chapters that each follow one ordinary day with six voices woven in. |
-| [survival-essentials](https://github.com/daharmattan1/survival-essentials) | Offline survival knowledge in two layers, 11 plain-language guides for people and 60 structured entries across 16 domains for an offline AI. Safety-critical claims are checked against CDC, USDA, Red Cross, and poison control (CC0). |
+| [handbook-for-living](https://github.com/daharmattan1/handbook-for-living) | An earlier, separate project with the same six traditions, six chapters that each follow one ordinary day with six voices woven in. |
+| [survival-essentials](https://github.com/daharmattan1/survival-essentials) | Offline survival knowledge in two layers, 11 plain-language guides for people and 116 structured entries (67 universal, 49 regional) for an offline AI. Claims were checked by AI agents against sources including CDC, USDA, Red Cross, and poison control, and have not yet been reviewed by a qualified person (CC0). |
 | [diy-photobook](https://github.com/daharmattan1/diy-photobook) | A local, zero-cloud toolkit that does the print math for a photo book (bleed, gutter-safe zones, spine width, DPI, full-wrap cover). Source-available, noncommercial (PolyForm Noncommercial). |
-| harness-patterns | Coming, with the general patterns from my private harness. |
+| [claude-code-harness-patterns](https://github.com/daharmattan1/claude-code-harness-patterns) | Claude Code hooks, git scripts and plan files for running many AI coding agents without letting them grade their own work. |
+| [design-skill](https://github.com/daharmattan1/design-skill) | A design skill for AI coding agents. It starts from whatever you have: a page, a screenshot, an existing site, written rules, or nothing. |
 
 ## Where else to find me
 
